@@ -2,6 +2,8 @@
 
 # dependencies
 /node_modules
+/web/node_modules
+/backend/node_modules
 /.pnp
 .pnp.*
 .yarn/*
@@ -16,7 +18,10 @@
 # next.js
 /.next/
 /.vinext/
+/web/.next/
+/web/.vinext/
 /out/
+/web/out/
 
 # misc
 .DS_Store
@@ -36,5 +41,10 @@ yarn-error.log*
 
 /dist/
 /.wrangler/
+/web/dist/
+/web/.wrangler/
 /outputs/
 /work/
+DerivedData/
+ios/**/xcuserdata/
+ios/**/UserInterfaceState.xcuserstate

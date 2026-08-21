@@ -1,0 +1,18 @@
+{
+  "name": "@mimo/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cd ../web && npm run dev",
+    "db:generate": "drizzle-kit --config drizzle.config.ts generate"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.2",
+    "vinext": "^1.0.0-beta.2"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.10",
+    "typescript": "5.9.3"
+  }
+}
